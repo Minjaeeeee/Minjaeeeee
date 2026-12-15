@@ -1,14 +1,12 @@
 ### Hi Everyone!! 👋
 
 ## 김민재 Minjae Kim (27)
-Hello every one! My name is Kim MinJae. I am currently studying to be come a Backend developer in the Department of IT Convergence at Nazarene University!
-<br>
-## 🔶Stats🔶
+
+### Stats
 [![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=Minjaeeeee)](https://github.com/Minjaeeeee/github-readme-stats)
 <br>
 
-## Skills😎
-### 💻 Languages
+## Skills
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=white)
